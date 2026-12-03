@@ -7,7 +7,7 @@
     const freshness = element('visit-freshness'), diagnostics = element('visit-diagnostics');
     const login = element('visit-login'), reload = element('visit-reload'), build = element('visit-build');
     const consent = element('visit-consent'), consentBox = element('visit-consent-box');
-    const CONSENT_KEY = 'spacecycle-location-consent-v1';
+    const CONSENT_KEY = 'spacecycle-location-consent-v2'; // v2: consent to terms (2026-12-03)
     try { if (consent && window.localStorage?.getItem(CONSENT_KEY)) consent.checked = true; } catch {}
     // Location is requested only after the user agrees on this screen (see /privacy#location).
     const consented = () => !consent || consent.checked === true;
