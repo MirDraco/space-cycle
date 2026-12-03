@@ -165,7 +165,7 @@ test('home reflects four registered indoor and five registered outdoor places', 
 });
 
 test('public pages have no trial labels or retired indoor place', async () => {
-    for (const route of ['/', '/spaces', '/qr?space=indoor-01', '/visit?space=indoor-01', '/badges', '/login', '/privacy']) {
+    for (const route of ['/', '/spaces', '/qr?space=indoor-01', '/visit?space=indoor-01', '/badges', '/login', '/privacy', '/terms']) {
         const response = await fetch(`${base}${route}`);
         assert.equal(response.status, 200, route);
         assert.equal(/테스트|향설/.test(await response.text()), false, route);

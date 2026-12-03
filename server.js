@@ -48,6 +48,7 @@ const pages = [
     ['/badges', 'badges.html', 'badges'],
     ['/login', 'login.html', null],
     ['/privacy', 'privacy.html', null],
+    ['/terms', 'terms.html', null],
 ];
 
 for (const [route, filename, active] of pages) {
